@@ -1,0 +1,121 @@
+date,ticket_type,weather,special_exhibition,visitor_count,weekday,is_weekend
+2026-04-01,Senior,Cloudy,Science,269,Wednesday,False
+2026-05-07,Child,Cloudy,Art,317,Thursday,False
+2026-04-15,Student,Cloudy,Art,351,Wednesday,False
+2026-03-24,Child,Rainy,Art,243,Tuesday,False
+2026-04-03,Senior,Rainy,Science,279,Friday,False
+2026-07-26,Student,Rainy,Art,473,Sunday,True
+2026-07-26,Adult,Rainy,No Exhibition,308,Sunday,True
+2026-03-22,Student,Cloudy,History,324,Sunday,True
+2026-01-30,Adult,Rainy,Science,338,Friday,False
+2026-04-07,Student,Cloudy,History,386,Tuesday,False
+2026-03-08,Student,Cloudy,History,293,Sunday,True
+2026-04-10,Child,Rainy,Science,160,Friday,False
+2026-06-25,Adult,Cloudy,Science,298,Thursday,False
+2026-01-26,Senior,Rainy,No Exhibition,197,Monday,False
+2026-02-11,Senior,Rainy,No Exhibition,122,Wednesday,False
+2026-06-19,Student,Sunny,Art,300,Friday,False
+2026-02-21,Adult,Sunny,Art,440,Saturday,True
+2026-04-16,Child,Cloudy,History,358,Thursday,False
+2026-07-02,Adult,Rainy,History,250,Thursday,False
+2026-01-10,Child,Rainy,History,410,Saturday,True
+2026-03-12,Student,Cloudy,Science,306,Thursday,False
+2026-02-07,Senior,Cloudy,Science,418,Saturday,True
+2026-05-28,Child,Rainy,History,292,Thursday,False
+2026-07-25,Senior,Cloudy,Science,377,Saturday,True
+2026-02-19,Senior,Rainy,Art,200,Thursday,False
+2026-01-04,Student,Cloudy,History,395,Sunday,True
+2026-02-24,Student,Rainy,History,248,Tuesday,False
+2026-05-04,Student,Sunny,Art,331,Monday,False
+2026-07-12,Senior,Rainy,History,333,Sunday,True
+2026-06-20,Senior,Rainy,No Exhibition,182,Saturday,True
+2026-02-15,Child,Rainy,History,320,Sunday,True
+2026-03-09,Senior,Rainy,Science,296,Monday,False
+2026-05-01,Child,Rainy,Art,192,Friday,False
+2026-04-24,Senior,Sunny,Science,280,Friday,False
+2026-06-18,Adult,Sunny,History,365,Thursday,False
+2026-07-02,Senior,Cloudy,Art,330,Thursday,False
+2026-04-26,Student,Rainy,Science,328,Sunday,True
+2026-04-02,Student,Cloudy,Art,311,Thursday,False
+2026-05-05,Senior,Sunny,No Exhibition,298,Tuesday,False
+2026-03-13,Student,Sunny,Science,285,Friday,False
+2026-04-13,Child,Rainy,History,303,Monday,False
+2026-07-07,Student,Sunny,Art,351,Tuesday,False
+2026-03-07,Adult,Rainy,History,313,Saturday,True
+2026-02-19,Adult,Cloudy,Science,294,Thursday,False
+2026-01-21,Student,Sunny,Science,388,Wednesday,False
+2026-05-31,Senior,Rainy,History,379,Sunday,True
+2026-03-23,Adult,Cloudy,Art,232,Monday,False
+2026-05-11,Adult,Sunny,No Exhibition,368,Monday,False
+2026-02-13,Senior,Cloudy,Science,273,Friday,False
+2026-07-14,Child,Sunny,Art,404,Tuesday,False
+2026-06-02,Student,Sunny,Art,302,Tuesday,False
+2026-03-30,Senior,Cloudy,Science,261,Monday,False
+2026-02-21,Child,Sunny,Art,399,Saturday,True
+2026-05-06,Senior,Cloudy,Science,314,Wednesday,False
+2026-07-16,Student,Sunny,History,265,Thursday,False
+2026-07-02,Adult,Rainy,Art,268,Thursday,False
+2026-03-03,Senior,Sunny,No Exhibition,284,Tuesday,False
+2026-07-14,Child,Rainy,Art,305,Tuesday,False
+2026-01-07,Senior,Rainy,Science,215,Wednesday,False
+2026-05-01,Child,Rainy,History,314,Friday,False
+2026-04-12,Adult,Cloudy,History,451,Sunday,True
+2026-06-24,Senior,Cloudy,No Exhibition,190,Wednesday,False
+2026-04-24,Child,Rainy,Art,221,Friday,False
+2026-02-12,Student,Rainy,History,358,Thursday,False
+2026-01-21,Child,Rainy,History,232,Wednesday,False
+2026-07-11,Child,Sunny,Art,399,Saturday,True
+2026-07-03,Student,Sunny,History,417,Friday,False
+2026-06-26,Student,Sunny,No Exhibition,332,Friday,False
+2026-03-18,Senior,Cloudy,Science,269,Wednesday,False
+2026-06-01,Student,Cloudy,No Exhibition,284,Monday,False
+2026-06-25,Adult,Cloudy,Art,266,Thursday,False
+2026-06-25,Child,Cloudy,History,393,Thursday,False
+2026-06-18,Child,Rainy,No Exhibition,112,Thursday,False
+2026-05-20,Senior,Sunny,Art,350,Wednesday,False
+2026-01-04,Student,Sunny,Art,434,Sunday,True
+2026-04-04,Senior,Cloudy,Art,431,Saturday,True
+2026-07-19,Child,Cloudy,Art,447,Sunday,True
+2026-07-04,Student,Sunny,Science,398,Saturday,True
+2026-02-23,Student,Sunny,Art,356,Monday,False
+2026-02-19,Senior,Rainy,History,254,Thursday,False
+2026-02-19,Adult,Sunny,History,331,Thursday,False
+2026-04-13,Child,Cloudy,No Exhibition,218,Monday,False
+2026-05-23,Adult,Cloudy,No Exhibition,299,Saturday,True
+2026-03-06,Child,Sunny,Art,419,Friday,False
+2026-04-23,Adult,Sunny,History,240,Thursday,False
+2026-03-29,Senior,Cloudy,Art,391,Sunday,True
+2026-01-01,Child,Rainy,History,242,Thursday,False
+2026-02-21,Child,Cloudy,Art,343,Saturday,True
+2026-06-18,Adult,Sunny,Science,351,Thursday,False
+2026-07-02,Senior,Cloudy,Art,212,Thursday,False
+2026-02-25,Student,Sunny,Science,424,Wednesday,False
+2026-01-04,Adult,Rainy,Art,351,Sunday,True
+2026-03-19,Child,Sunny,Art,341,Thursday,False
+2026-07-09,Child,Sunny,History,336,Thursday,False
+2026-07-30,Child,Cloudy,No Exhibition,292,Thursday,False
+2026-07-16,Senior,Sunny,Science,353,Thursday,False
+2026-06-06,Adult,Cloudy,No Exhibition,294,Saturday,True
+2026-05-03,Child,Rainy,Science,264,Sunday,True
+2026-07-02,Senior,Rainy,History,303,Thursday,False
+2026-01-24,Student,Cloudy,No Exhibition,359,Saturday,True
+2026-02-15,Adult,Cloudy,History,299,Sunday,True
+2026-04-06,Student,Cloudy,Science,330,Monday,False
+2026-02-19,Senior,Sunny,Science,328,Thursday,False
+2026-07-19,Student,Rainy,No Exhibition,231,Sunday,True
+2026-07-30,Student,Rainy,No Exhibition,131,Thursday,False
+2026-04-23,Senior,Rainy,Science,273,Thursday,False
+2026-01-21,Adult,Sunny,History,334,Wednesday,False
+2026-01-21,Adult,Rainy,History,328,Wednesday,False
+2026-03-13,Child,Cloudy,Art,298,Friday,False
+2026-02-26,Child,Sunny,Science,244,Thursday,False
+2026-03-18,Senior,Sunny,No Exhibition,331,Wednesday,False
+2026-01-04,Child,Rainy,Science,310,Sunday,True
+2026-05-23,Senior,Rainy,No Exhibition,251,Saturday,True
+2026-07-19,Adult,Rainy,History,265,Sunday,True
+2026-02-28,Child,Sunny,No Exhibition,331,Saturday,True
+2026-04-09,Student,Rainy,Science,170,Thursday,False
+2026-02-06,Student,Sunny,No Exhibition,258,Friday,False
+2026-04-16,Student,Cloudy,History,271,Thursday,False
+2026-03-12,Adult,Sunny,Art,380,Thursday,False
+2026-07-26,Senior,Sunny,No Exhibition,315,Sunday,True
